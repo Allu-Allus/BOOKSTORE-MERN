@@ -14,8 +14,8 @@ import AdminCareers from "./admin/pages/AdminCareers"
 import AdminHome from "./admin/pages/AdminHome"
 import AdminSettings from "./admin/pages/AdminSettings"
 import { ToastContainer } from "react-toastify"
-import PaymentSuccess from "./user/pages/paymentSuccess"
-import PaymentError from "./user/pages/paymentError"
+import PaymentSuccess from "./user/pages/PaymentSuccess"
+import PaymentError from "./user/pages/PaymentError"
 
 
 
